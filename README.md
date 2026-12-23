@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Diary Kaka Ziad 👋
 
-<!--
-**diary-kakaziad/diary-kakaziad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Software and Informatics Engineering student
+at Salahaddin University-Erbil.
 
-Here are some ideas to get you started:
+## Skills
+- Java (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Cybersecurity
+- Software Development
+
+## Languages
+- Kurdish (native), English (B1)
+
+## Contact
+- Email: diary.kakaziad@gmail.com
